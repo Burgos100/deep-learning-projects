@@ -204,11 +204,6 @@ class RumoresApp:
         # ----------------------------------------------------
         # Vecindad de Moore:
         #
-        # X X X
-        # X C X
-        # X X X
-        #
-        # Se revisan las 8 celdas que rodean a C.
         # ----------------------------------------------------
 
         for df in [-1, 0, 1]:
